@@ -1,4 +1,4 @@
-# <img src="https://github.com/BlyZeYT/ConsoleNexusEngine/blob/master/Icon.svg" height="50" align="center"> ConsoleNexusEngine
+# <img src="https://github.com/BlyZeYT/ConsoleNexusEngine/blob/master/Icon.svg" height="45" align="center"> ConsoleNexusEngine
 
 ## A game engine for creating games in the windows console written in C#
 
