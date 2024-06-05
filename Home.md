@@ -1,1 +1,1 @@
-**Welcome to the ConsoleNexusEngine wiki!**
+**Welcome to the ConsoleNexusEngine wiki 👋**
