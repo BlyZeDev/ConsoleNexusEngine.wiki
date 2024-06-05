@@ -59,7 +59,7 @@ Settings.StopGameKey = NexusKey.Escape;
 Settings.Title = "My first game";
 ```
 
-# Run your console game (the right way) 🏃🏼
+# Run your console game (best practices) 🏃🏼
 **To use this code block you need to add the namespace `ConsoleNexusEngine.Helpers`**
 ```cs
 // If the current console window is a conhost.exe process, this returns true
