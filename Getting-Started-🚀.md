@@ -40,11 +40,11 @@ public sealed class TestGame : ConsoleGame
 
 # Customizing your console game 🌈
 ```cs
-// If false all inputs are ignored
-Settings.AllowInputs = true;
+// Set the allowed input types
+Settings.InputTypes = NexusInputType.All;
 
 // Set the color palette of the console
-Settings.ColorPalette = NexusColorPalette.Windows;
+Settings.ColorPalette = new WindowsColorPalette();
 
 // Set the font family and size of the console
 Settings.Font = new TerminalFont(new NexusSize(25));
@@ -57,17 +57,21 @@ Settings.StopGameKey = NexusKey.Escape;
 
 // Set the title of the console
 Settings.Title = "My first game";
+
+// If true, enables hardware monitoring
+Settings.EnableMonitoring = true;
 ```
 
 # Run your console game (best practices) 🏃🏼
 **To use this code block you need to add the namespace `ConsoleNexusEngine.Helpers`**
 ```cs
 // If the current console window is a conhost.exe process, this returns true
-if (!NexusEngineHelper.IsConsoleHost())
+if (!NexusEngineHelper.IsSupportedConsole())
 {
     // This restarts the whole program in a conhost.exe process, so better use it at the start of the program
     // Due to Windows limitations this is the only way to properly ensure that the current window is a conhost.exe process
-    NexusEngineHelper.StartAppInConhost();
+    // Optionally you can request to start the app as administrator (That's required for things like CPU temperature)
+    NexusEngineHelper.StartInSupportedConsole();
     return;
 }
 ```
