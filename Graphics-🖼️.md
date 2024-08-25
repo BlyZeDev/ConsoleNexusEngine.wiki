@@ -41,8 +41,8 @@ Just type `Graphic.Clear` and you will get all of them listed in VS.
 # Changing the background color 🎨
 
 ```cs
-// Set the background color of the console
-Graphic.SetBackground(Settings.ColorPalette.Color5);
+// To set the background color of the console you need to change the first color of the color palette
+Settings.ColorPalette = new WindowsColorPalette();
 
 // Remember to render the changes to the visible buffer
 Graphic.Render();
