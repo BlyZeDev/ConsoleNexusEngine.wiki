@@ -44,8 +44,8 @@ Just type `Graphic.Clear` and you will get all of them listed in VS.
 // To set the background color of the console you need to change the first color of the color palette
 Settings.ColorPalette = new WindowsColorPalette();
 
-// Remember to render the changes to the visible buffer
-Graphic.Render();
+// You don't need to call render here because the windows is refreshed on color palette change
+//Graphic.Render();
 ```
 
 # Retrieving the current buffer 1️⃣0️⃣1️⃣0️⃣
