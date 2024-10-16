@@ -1,5 +1,5 @@
 # Rendering your first pixel ◽
-**To use this all graphic features you need to add the namespace `ConsoleNexusEngine.Graphics`**
+**To use graphic features you need to add the namespace `ConsoleNexusEngine.Graphics`**
 
 Imagine the console buffer as a two-dimensional array where each pixel is one entry. So if the console has 100x50 pixels the array is [100, 50].
 
