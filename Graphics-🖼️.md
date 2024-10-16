@@ -4,11 +4,11 @@
 
 `Graphic` contains all methods for drawing and rendering to the console.
 
-The safest way to make sure that the color you want to render is in the color palette is by using `Setting.ColorPalette.Color[1-16]`. If you try to render a color that is not in the color palette, the game will throw an exception.
+The safest way to make sure that the color you want to render is in the color palette is by using `NexusColorIndex.Color<1-15>`. If you try to render a color that is not in the color palette, the game will throw an exception.
 
 ```cs
 // Draws the character X at position X = 0 and Y = 0 in the console buffer
-Graphic.DrawPixel(new NexusCoord(0, 0), new NexusChar('X', Settings.ColorPalette.Color5));
+Graphic.DrawPixel(new NexusCoord(0, 0), new NexusChar('X', NexusColorIndex.Color5));
 
 // Renders the buffer and makes it actually visible
 Graphic.Render();
@@ -74,7 +74,7 @@ Create it once on startup and cache it in a field because the performance is wor
 
 ```cs
 var startCoordinate = new NexusCoord(0, 0);
-var character = new NexusChar(NexusSpecialChar.FullBlock, Settings.ColorPalette.Color5);
+var character = new NexusChar(NexusSpecialChar.FullBlock, NexusColorIndex.Color5);
 
 // Draws a filled rectangle from position X = 0 and Y = 0, 25 pixels to the right and 20 pixels down
 Graphic.DrawShape(startCoordinate, new NexusRectangle(new NexusSize(25, 20), character, true));
