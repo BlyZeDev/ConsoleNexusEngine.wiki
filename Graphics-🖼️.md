@@ -129,7 +129,7 @@ Graphic.Render();
 
 ### Important
 Don't create a new `NexusAnimation` instance every time you call `Graphic.DrawAnimation`<br>
-Create it once on startup and cache it in a field because the current rendered frame is stored in the `NexusAnimation` itself and the performance is also worse because the animation is completely reloaded every time
+Create it once on startup and cache it in a field because the current rendered frame is stored in the `NexusAnimation` itself and the performance is also worse because the animation is completely reloaded every frame
 
 ***
 
