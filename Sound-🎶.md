@@ -1,4 +1,4 @@
-# Play your first sound 🎼
+# Play music and sounds like a pro 🎼
 **To use sound features you need to add the namespace `ConsoleNexusEngine.Sound`**
 
 First you need to load the sound from a file. If you have a file in the same directory as the .exe of you program you can do it like this.
