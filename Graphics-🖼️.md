@@ -52,10 +52,7 @@ Settings.ColorPalette = new WindowsColorPalette();
 # Retrieving the current buffer 1️⃣0️⃣1️⃣0️⃣
 
 ```cs
-// Retrieves the whole console buffer including the pixels that are not rendered yet
-NexusChar[,] buffer = Graphic.GetBuffer();
-
-// Retrieves the pixel at position X = 0 and Y = 0
+// Retrieves the pixel at position X = 0 and Y = 0. This includes characters that aren't rendered yet.
 NexusChar pixel = Graphic.GetPixel(new NexusCoord(0, 0));
 ```
 
