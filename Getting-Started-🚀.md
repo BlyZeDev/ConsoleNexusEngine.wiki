@@ -30,6 +30,12 @@ public sealed class TestGame : ConsoleGame
         // Called every frame and contains the input that were made last frame.
     }
 
+    protected override void OnCrash(Exception exception)
+    {
+        // Called once if an unhandled exception occurs.
+        // Show the user an error message and write into a log here.
+    }
+
     protected override void CleanUp()
     {
         // Called once after stopping the game.
@@ -49,17 +55,11 @@ Settings.ColorPalette = new WindowsColorPalette();
 // Set the font family and size of the console
 Settings.Font = new TerminalFont(new NexusSize(25));
 
-// Set the thread priority of the game thread
-Settings.Priority = ThreadPriority.Highest;
-
 // Set the key that should immediately stop the game
 Settings.StopGameKey = NexusKey.Escape;
 
 // Set the title of the console
 Settings.Title = "My first game";
-
-// If true, enables hardware monitoring
-Settings.EnableMonitoring = true;
 ```
 
 # Run your console game (best practices) 🏃🏼
@@ -70,7 +70,7 @@ if (!NexusEngineHelper.IsSupportedConsole())
 {
     // This restarts the whole program in a conhost.exe process, so better use it at the start of the program
     // Due to Windows limitations this is the only way to properly ensure that the current window is a conhost.exe process
-    // Optionally you can request to start the app as administrator (That's required for things like CPU temperature)
+    // Optionally you can request to start the app as administrator
     NexusEngineHelper.StartInSupportedConsole();
     return;
 }
