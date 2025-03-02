@@ -12,7 +12,7 @@
 using ConsoleNexusEngine;
 using ConsoleNexusEngine.IO;
 
-public sealed class TestGame : ConsoleGame
+public sealed class TestGame : NexusConsoleGame
 {
     public TestGame()
     {
@@ -53,7 +53,7 @@ Settings.InputTypes = NexusInputType.All;
 Settings.ColorPalette = new WindowsColorPalette();
 
 // Set the font family and size of the console
-Settings.Font = new TerminalFont(new NexusSize(25));
+Settings.Font = new NexusFont("Terminal", new NexusSize(25));
 
 // Set the key that should immediately stop the game
 Settings.StopGameKey = NexusKey.Escape;
